@@ -1,4 +1,4 @@
-##Goal
+## Goal
 
 Square-1 puzzle's optimal solver.
 
@@ -6,7 +6,7 @@ Ideal for Apps using Python web frameworks (e.g. Django/Flask) and trying to bui
 
 Reference of the C++ code: https://github.com/qqwref/sq1opt/blob/master/README.md.
 
-##Guidance for developers
+## Guidance for developers
 
 For the first time, the solver will cold start and compute some intermediate tables and materialize to dat files. But starting from the first time, the solver will warm start and load information from those dat files directly to save computation. So you should expect some delay when you run this program for the first time.
 
@@ -18,7 +18,7 @@ Even with those optimizations, solving a single case takes more than 10 seconds 
 
 You may also serve this as a SQ-1 explorer online, but warn the users on the potential slowness.
 
-##Guidance for users
+## Guidance for users
 
 Usage:
 python jaap.py A1B2C3D45E6F7G8H-
@@ -28,6 +28,8 @@ then clockwise around the bottom layer. Optionally, the middle layer is denoted 
 
 So the solved state looks like:
 Top Layer
+
+```
 --------------
 | \       /  |
 |B \  2  / C |
@@ -37,7 +39,10 @@ Top Layer
 |A /  4  \ D |
 | /       \  |
 --------------
+```
+
 Bottom Layer
+```
 --------------
 | \       /  |
 |H \  5  / E |
@@ -47,18 +52,19 @@ Bottom Layer
 |G /  7  \ F |
 | /       \  |
 --------------
+```
 
 e.g.
 python jaap.py A1B2C4D38E6F7G5H-
 Solves the parity:
 python jaap.py A1B2C4D35E6F7G8H/
 
-##Future plan
+## Future plan
 
 - Handle flag parsing and behavior.
 - Partial solution not supported.
 
-##Appendix
+## Appendix
 
 Credits to ChatGPT which did all the translation work.
 
